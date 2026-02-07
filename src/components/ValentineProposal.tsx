@@ -75,8 +75,13 @@ const ValentineProposal = () => {
                   />
                 </motion.div>
 
+                <p className="font-display text-lg md:text-xl text-foreground/70 italic mb-6 max-w-2xl mx-auto">
+                  After making you wait so long, I could have made you wait even more...
+                  <br />but I am finally asking you, the moment you were waiting for the most...
+                </p>
+
                 <h2 className="font-script text-5xl md:text-7xl lg:text-8xl text-gradient-romantic mb-8">
-                  Will You Be My Valentine?
+                  Will You Be My Valentine For Now and Forever?
                 </h2>
 
                 <p className="font-display text-xl md:text-2xl text-foreground/70 italic mb-12 max-w-2xl mx-auto">
