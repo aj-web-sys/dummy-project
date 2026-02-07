@@ -21,7 +21,7 @@ const Footer = () => {
           for Juhi
         </motion.p>
         <p className="font-script text-2xl text-primary mt-4">
-          Happy Rose Day 2025
+          Happy Rose Day 2026
         </p>
       </div>
     </footer>
